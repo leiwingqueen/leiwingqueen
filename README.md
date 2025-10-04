@@ -2,7 +2,7 @@ Hi, welcome to my github home page
 ---
 [![my github data](https://github-readme-stats.vercel.app/api?username=leiwingqueen&show_icons=true&theme=algolia)]()
 
-- 🌱 I’m currently learning algrithom and distribute storage system
+- I’m currently learning algrithom and open telemetry
 
 <!--
 **leiwingqueen/leiwingqueen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
